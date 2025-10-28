@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+    margin: 0;
+    display: flex;
+    width: 100dvw;
+    height: 100dvh;
+    justify-content: center;
+    background-color: rgb(241, 241, 241);
+}
+main{
+    width: 85%;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 5px;
+}
+.row{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+}
+.child{
+    background-color: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 5px;
+}
+.childone{
+    width: 100%;
+    height: 75%;
+    border: none;
+    box-shadow: none;
+}
+.childish{
+    color: transparent;
+    border: none;
+    box-shadow: none;
+}
+h3{
+    margin: 0px;
+}
+.child:first-child{
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+.child:last-child{
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+::-webkit-scrollbar{
+    display: none;
+}
+    </style>
+</head>
+<body>
+    <main>
+        <div class="row">
+            <div class="child childone">
+            </div>
+            <div class="child">
+                <h3>Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error optio impedit deserunt a molestiae ipsam facere, atque cumque commodi repudiandae ipsum incidunt perspiciatis reprehenderit tenetur amet? Reprehenderit aliquam unde odio!</p>
+            </div>
+            <div class="child">
+                <h3>Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error optio impedit deserunt a molestiae ipsam facere, atque cumque commodi repudiandae ipsum incidunt perspiciatis reprehenderit tenetur amet? Reprehenderit aliquam unde odio!</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="child">
+                <h3>Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error optio impedit deserunt a molestiae ipsam facere, atque cumque commodi repudiandae ipsum incidunt perspiciatis reprehenderit tenetur amet? Reprehenderit aliquam unde odio!</p>
+            </div>
+            <div class="child">
+                <h3>Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error optio impedit deserunt a molestiae ipsam facere, atque cumque commodi repudiandae ipsum incidunt perspiciatis reprehenderit tenetur amet? Reprehenderit aliquam unde odio!</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="child">
+                <h3>Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error optio impedit deserunt a molestiae ipsam facere, atque cumque commodi repudiandae ipsum incidunt perspiciatis reprehenderit tenetur amet? Reprehenderit aliquam unde odio!</p>
+            </div>
+            <div class="child">
+                <h3>Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error optio impedit deserunt a molestiae ipsam facere, atque cumque commodi repudiandae ipsum incidunt perspiciatis reprehenderit tenetur amet? Reprehenderit aliquam unde odio!</p>
+            </div>
+            <div class="child childish">
+                <h3>Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error optio impedit deserunt a molestiae ipsam facere, atque cumque commodi repudiandae ipsum incidunt perspiciatis reprehenderit tenetur amet? Reprehenderit aliquam unde odio!</p>
+            </div>
+            <div class="child">
+                <h3>Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error optio impedit deserunt a molestiae ipsam facere, atque cumque commodi repudiandae ipsum incidunt perspiciatis reprehenderit tenetur amet? Reprehenderit aliquam unde odio!</p>
+            </div>
+            </div>
+    </main>
+</body>
+</html>
